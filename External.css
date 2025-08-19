@@ -1,0 +1,18 @@
+ 
+        h1{
+            font-weight: 500;
+        }
+        p{
+            text-align: justify;
+            color: blue;
+            font-size: larger;
+        }
+        ul{
+           list-style-type: circle;
+           color: red;
+        }
+        body{
+            background-image: url("leetcodelogo.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
